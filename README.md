@@ -14,10 +14,10 @@ Both ran in VirtualBox on a host-only network, isolated from the internet during
 ## Commands Used
 | Command | Purpose |
 |---|---|
-| `nmap -sn 192.168.56.0/24` | Find live hosts |
+| `sudo nmap -sn 192.168.56.0/24` | Find live hosts |
 | `nmap -sV 192.168.56.101` | Detect services and versions |
-| `nmap -sS -sV -O -p- 192.168.56.101` | Scan all ports and guess the OS |
-| `nmap -sV --script vuln 192.168.56.101` | Check for known vulnerabilities |
+| `sudo nmap -sS -sV -O -p- 192.168.56.101` | Scan all ports and guess the OS |
+| `sudo nmap -sV --script vuln 192.168.56.101` | Check for known vulnerabilities |
 
 ## Results
 - The default scan (1,000 ports) found 23 open ports.
@@ -53,5 +53,9 @@ Scanning all ports revealed services that the default scan missed. Scan results 
 ### Full port scan
 ![Full scan 1](screenshots/fullscan1.png)
 ![Full scan 2](screenshots/fullscan2.png)
+
+### Vulnerability scan
+![Vulnerability scan 1](screenshots/vuln1.png)
+![Vulnerability scan 2](screenshots/vuln2.png)
 
 *Performed only on my own lab machines, for learning.*
