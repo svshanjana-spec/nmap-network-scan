@@ -38,7 +38,7 @@ Both ran in VirtualBox on a host-only network, isolated from the internet during
 - Use a firewall and keep software updated.
 
 ## What I Learned
-Scanning all ports revealed services that the default scan missed. Scan results need to be checked and explained, not just collected.
+I learned to build an isolated lab, use different Nmap scans, and read the results. Scanning all ports showed services that the default scan missed.
 
 ## Screenshots
 ### Host-only network settings
